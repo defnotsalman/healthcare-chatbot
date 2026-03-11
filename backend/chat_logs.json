@@ -1,0 +1,65 @@
+[
+  {
+    "id": "log_1",
+    "session_id": "session_1773244974088",
+    "user_message": "hello",
+    "bot_response": "\ud83d\udc4b Hello! Welcome to **MediCare Assistant**, your 24/7 healthcare appointment helper!\n\nI can help you with:\n\u2022 \ud83d\udcc5 Book or manage appointments\n\u2022 \ud83d\udd0d Find the right doctor or specialist\n\u2022 \ud83d\udc8a Medication and pr",
+    "timestamp": "2026-03-11T21:03:02.098641"
+  },
+  {
+    "id": "log_2",
+    "session_id": "session_1773244974088",
+    "user_message": "emergency guidance",
+    "bot_response": "\ud83d\udea8 **MEDICAL EMERGENCY \u2014 ACT IMMEDIATELY**\n\n**Call 911 now** or go to your nearest Emergency Room!\n\n**Signs requiring immediate help:**\n\u2022 Chest pain or pressure\n\u2022 Difficulty breathing\n\u2022 Loss of conscio",
+    "timestamp": "2026-03-11T21:03:12.496966"
+  },
+  {
+    "id": "log_3",
+    "session_id": "session_1773244974088",
+    "user_message": "Find nearest ER",
+    "bot_response": "\ud83d\udc42 **ENT \u2014 Ear, Nose & Throat Services:**\n\n**Conditions Treated:**\n\u2022 Hearing loss & tinnitus\n\u2022 Ear infections & ear tubes\n\u2022 Sinusitis & nasal polyps\n\u2022 Tonsillitis & adenoid problems\n\u2022 Voice & swallowin",
+    "timestamp": "2026-03-11T21:03:20.314233"
+  },
+  {
+    "id": "log_4",
+    "session_id": "session_1773246138658",
+    "user_message": "Clinic hours",
+    "bot_response": "\ud83d\udd50 **MediCare Clinic Hours:**\n\n| Day | Hours |\n|-----|-------|\n| Monday\u2013Friday | 7:00 AM \u2013 8:00 PM |\n| Saturday | 8:00 AM \u2013 5:00 PM |\n| Sunday | 9:00 AM \u2013 2:00 PM |\n| Public Holidays | Emergency only |",
+    "timestamp": "2026-03-11T16:22:21.600538"
+  },
+  {
+    "id": "log_5",
+    "session_id": "session_1773246138658",
+    "user_message": "Book appointment",
+    "bot_response": "\ud83d\udcc5 I'd be happy to help you **book an appointment**!\n\nPlease choose the type of appointment:\n\n\u2022 **General Consultation** \u2014 Routine check-up or common illness\n\u2022 **Specialist Visit** \u2014 Cardiologist, Orth",
+    "timestamp": "2026-03-11T16:22:26.278305"
+  },
+  {
+    "id": "log_6",
+    "session_id": "session_1773246138658",
+    "user_message": "Dental appointment",
+    "bot_response": "\ud83e\uddb7 **Dental Services at MediCare:**\n\n**General Dentistry:**\n\u2022 Routine cleanings & exams\n\u2022 X-rays & diagnostics\n\u2022 Fillings & crowns\n\u2022 Tooth extractions\n\u2022 Root canals\n\n**Cosmetic Dentistry:**\n\u2022 Teeth whi",
+    "timestamp": "2026-03-11T16:22:34.934974"
+  },
+  {
+    "id": "log_7",
+    "session_id": "session_1773246138658",
+    "user_message": "Toothache emergency",
+    "bot_response": "\ud83e\uddb7 **Dental Services at MediCare:**\n\n**General Dentistry:**\n\u2022 Routine cleanings & exams\n\u2022 X-rays & diagnostics\n\u2022 Fillings & crowns\n\u2022 Tooth extractions\n\u2022 Root canals\n\n**Cosmetic Dentistry:**\n\u2022 Teeth whi",
+    "timestamp": "2026-03-11T16:22:38.882193"
+  },
+  {
+    "id": "log_8",
+    "session_id": "session_1773246138658",
+    "user_message": "Orthodontics consultation",
+    "bot_response": "I'm sorry, I didn't quite understand that. Could you rephrase your question? You can ask me about:\n\u2022 Booking or cancelling appointments\n\u2022 Doctor information\n\u2022 Medical services\n\u2022 Emergency help\n\u2022 Insur",
+    "timestamp": "2026-03-11T16:22:43.303990"
+  },
+  {
+    "id": "log_9",
+    "session_id": "session_1773246138658",
+    "user_message": "Contact us",
+    "bot_response": "\ud83d\udcde **Contact MediCare Clinic:**\n\n**Main Reception:** 1-800-MEDICARE\n**Emergency:** 911 (always) or 1-800-MED-EMER\n**Nurse Advice Line:** 1-800-NURS-HELP (24/7)\n**Billing:** 1-800-BILL-MED\n**Pharmacy:**",
+    "timestamp": "2026-03-11T16:22:49.106717"
+  }
+]

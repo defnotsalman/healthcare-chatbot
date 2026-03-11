@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "r001",
+    "intent": "greeting",
+    "active": true,
+    "keywords": [
+      "hello",
+      "hi",
+      "hey",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "greetings",
+      "howdy"
+    ],
+    "patterns": [
+      "^(hi|hey|hello|yo)\\b"
+    ],
+    "response": "\ud83d\udc4b Hello! Welcome to **MediCare Assistant**, your 24/7 healthcare appointment helper!\n\nI can help you with:\n\u2022 \ud83d\udcc5 Book or manage appointments\n\u2022 \ud83d\udd0d Find the right doctor or specialist\n\u2022 \ud83d\udc8a Medication and prescription queries\n\u2022 \ud83d\udea8 Emergency guidance\n\u2022 \ud83d\udcb3 Insurance and billing questions\n\nWhat would you like help with today?",
+    "quick_replies": [
+      "Book an appointment",
+      "Find a doctor",
+      "Emergency help",
+      "My appointments"
+    ]
+  },
+  {
+    "id": "r002",
+    "intent": "book_appointment",
+    "active": true,
+    "keywords": [
+      "book",
+      "schedule",
+      "appointment",
+      "reserve",
+      "set up",
+      "arrange",
+      "make an appointment"
+    ],
+    "patterns": [
+      "book.*(appointment|visit|slot)",
+      "schedule.*(appointment|doctor|visit)"
+    ],
+    "response": "\ud83d\udcc5 I'd be happy to help you **book an appointment**!\n\nPlease choose the type of appointment:\n\n\u2022 **General Consultation** \u2014 Routine check-up or common illness\n\u2022 **Specialist Visit** \u2014 Cardiologist, Orthopedist, Dermatologist, etc.\n\u2022 **Dental Care** \u2014 Cleaning, fillings, or oral health\n\u2022 **Mental Health** \u2014 Therapy, counseling, psychiatry\n\u2022 **Diagnostics** \u2014 Lab tests, X-rays, MRI, ultrasound\n\u2022 **Pediatrics** \u2014 For children under 18\n\nYou can also call us at **1-800-MEDICARE** or visit **medicare-clinic.com/book**.",
+    "quick_replies": [
+      "General consultation",
+      "Find a specialist",
+      "Dental appointment",
+      "Lab tests"
+    ]
+  },
+  {
+    "id": "r003",
+    "intent": "cancel_appointment",
+    "active": true,
+    "keywords": [
+      "cancel",
+      "cancellation",
+      "reschedule",
+      "postpone",
+      "change appointment",
+      "move appointment"
+    ],
+    "patterns": [
+      "cancel.*(appointment|visit|booking)",
+      "reschedule.*(appointment|visit)"
+    ],
+    "response": "\u274c To **cancel or reschedule** your appointment:\n\n**Online (Fastest):**\n1. Log in to your patient portal at **myhealth.medicare-clinic.com**\n2. Go to *My Appointments*\n3. Select the appointment and choose *Cancel* or *Reschedule*\n\n**By Phone:**\nCall **1-800-MEDICARE** (Mon\u2013Sat, 7am\u20138pm)\n\n**Important:** Please cancel at least **24 hours in advance** to avoid a $25 no-show fee.\n\nDo you need help with anything else?",
+    "quick_replies": [
+      "Book new appointment",
+      "Rescheduling policy",
+      "Contact reception"
+    ]
+  },
+  {
+    "id": "r004",
+    "intent": "emergency",
+    "active": true,
+    "keywords": [
+      "emergency",
+      "urgent",
+      "chest pain",
+      "heart attack",
+      "can't breathe",
+      "unconscious",
+      "severe pain",
+      "ambulance",
+      "911",
+      "critical"
+    ],
+    "patterns": [
+      "(chest|heart).*(pain|attack)",
+      "can.t breathe",
+      "emergency"
+    ],
+    "response": "\ud83d\udea8 **MEDICAL EMERGENCY \u2014 ACT IMMEDIATELY**\n\n**Call 911 now** or go to your nearest Emergency Room!\n\n**Signs requiring immediate help:**\n\u2022 Chest pain or pressure\n\u2022 Difficulty breathing\n\u2022 Loss of consciousness\n\u2022 Severe bleeding\n\u2022 Stroke symptoms (face drooping, arm weakness, speech difficulty)\n\n**Our Emergency Line:** 1-800-MED-EMER (24/7)\n**Nearest ER:** St. Mary's Hospital \u2014 0.8 miles from city center\n\n\u26a0\ufe0f *Do NOT wait \u2014 call emergency services immediately.*",
+    "quick_replies": [
+      "Find nearest ER",
+      "Urgent care options",
+      "Call advice nurse"
+    ]
+  },
+  {
+    "id": "r005",
+    "intent": "find_doctor",
+    "active": true,
+    "keywords": [
+      "doctor",
+      "physician",
+      "specialist",
+      "find doctor",
+      "who is",
+      "which doctor",
+      "recommend a doctor"
+    ],
+    "patterns": [
+      "find.*(doctor|physician|specialist)",
+      "(which|what|who).*(doctor|physician)"
+    ],
+    "response": "\ud83e\ude7a Here are our **available specialists**:\n\n| Specialty | Doctor | Available |\n|-----------|--------|----------|\n| \ud83d\udc93 Cardiology | Dr. Sarah Chen | Mon, Wed, Fri |\n| \ud83e\uddb4 Orthopedics | Dr. James Patel | Tue, Thu |\n| \ud83e\udde0 Neurology | Dr. Maria Santos | Mon\u2013Wed |\n| \ud83d\udc76 Pediatrics | Dr. Lisa Park | Mon\u2013Sat |\n| \ud83e\ude7b Radiology | Dr. Tom Williams | Daily |\n| \ud83e\uddec Oncology | Dr. Anna Rivera | Wed, Fri |\n| \ud83e\uddb7 Dentistry | Dr. Kevin Moore | Mon\u2013Fri |\n| \ud83e\uddd8 Psychiatry | Dr. Grace Kim | Tue, Thu, Sat |\n\nWould you like to book with a specific doctor?",
+    "quick_replies": [
+      "Book with a doctor",
+      "Cardiologist",
+      "Pediatrician",
+      "General doctor"
+    ]
+  },
+  {
+    "id": "r006",
+    "intent": "hours",
+    "active": true,
+    "keywords": [
+      "hours",
+      "open",
+      "close",
+      "timing",
+      "when",
+      "schedule",
+      "working hours",
+      "clinic hours",
+      "office hours"
+    ],
+    "patterns": [
+      "(what|when).*(hour|time|open|close)",
+      "(open|close).*(time|hour)"
+    ],
+    "response": "\ud83d\udd50 **MediCare Clinic Hours:**\n\n| Day | Hours |\n|-----|-------|\n| Monday\u2013Friday | 7:00 AM \u2013 8:00 PM |\n| Saturday | 8:00 AM \u2013 5:00 PM |\n| Sunday | 9:00 AM \u2013 2:00 PM |\n| Public Holidays | Emergency only |\n\n\ud83d\udea8 **Emergency Department:** Open 24/7, 365 days a year\n\n\ud83d\udcde **After-hours advice line:** 1-800-NURS-HELP\n\nFor the fastest service, arrive before 10 AM or after 3 PM to avoid peak hours.",
+    "quick_replies": [
+      "Book appointment",
+      "Emergency hours",
+      "Contact us"
+    ]
+  },
+  {
+    "id": "r007",
+    "intent": "location",
+    "active": true,
+    "keywords": [
+      "where",
+      "location",
+      "address",
+      "directions",
+      "how to get",
+      "map",
+      "clinic address",
+      "find us"
+    ],
+    "patterns": [
+      "where.*(clinic|hospital|located|find)",
+      "(address|location|directions)"
+    ],
+    "response": "\ud83d\udccd **MediCare Clinic Locations:**\n\n**Main Campus:**\n\ud83c\udfe5 123 Healthcare Blvd, Medical District\nCity, State 12345\n\n**North Branch:**\n\ud83c\udfe5 456 Wellness Ave, North Quarter\nCity, State 12346\n\n**Getting Here:**\n\u2022 \ud83d\ude97 Free parking available (Lot A & B)\n\u2022 \ud83d\ude8c Bus lines 12, 34, 67 stop outside\n\u2022 \ud83d\ude87 Metro: Healthcare Station (Blue Line)\n\n**Google Maps:** maps.medicare-clinic.com\n\nAmbulatory patients should use the main entrance on Healthcare Blvd.",
+    "quick_replies": [
+      "Get directions",
+      "Parking info",
+      "Public transport"
+    ]
+  },
+  {
+    "id": "r008",
+    "intent": "insurance",
+    "active": true,
+    "keywords": [
+      "insurance",
+      "coverage",
+      "insured",
+      "policy",
+      "plan",
+      "network",
+      "in-network",
+      "out-of-network",
+      "covered"
+    ],
+    "patterns": [
+      "(insurance|coverage|plan).*(accept|cover|network)",
+      "accept.*(insurance|plan)"
+    ],
+    "response": "\ud83d\udcb3 **Accepted Insurance Plans:**\n\n**Major Providers:**\n\u2022 Blue Cross Blue Shield \u2705\n\u2022 Aetna \u2705\n\u2022 United Healthcare \u2705\n\u2022 Cigna \u2705\n\u2022 Humana \u2705\n\u2022 Medicare & Medicaid \u2705\n\u2022 Kaiser Permanente \u2705\n\n**Important Notes:**\n\u2022 Always bring your insurance card to appointments\n\u2022 Co-pays are due at time of service\n\u2022 Pre-authorization may be required for specialist visits\n\u2022 We offer **financial assistance** for uninsured patients\n\n\ud83d\udcde Insurance queries: **1-800-INS-HELP**",
+    "quick_replies": [
+      "Check my coverage",
+      "Billing questions",
+      "Financial assistance",
+      "Self-pay options"
+    ]
+  },
+  {
+    "id": "r009",
+    "intent": "prescription",
+    "active": true,
+    "keywords": [
+      "prescription",
+      "refill",
+      "medication",
+      "medicine",
+      "pills",
+      "drugs",
+      "pharmacy",
+      "rx",
+      "medicine refill"
+    ],
+    "patterns": [
+      "(refill|renew).*(prescription|medication|medicine)",
+      "prescription.*(refill|renewal)"
+    ],
+    "response": "\ud83d\udc8a **Prescription Refill Options:**\n\n**Online Portal (Fastest \u2014 24/7):**\n1. Log in at **myhealth.medicare-clinic.com**\n2. Click *Prescriptions* \u2192 *Request Refill*\n3. Select medication and pharmacy\n4. Allow **2\u20133 business days**\n\n**Mobile App:**\nDownload *MediCare App* and request in 30 seconds!\n\n**By Phone:**\n\ud83d\udcde Call **1-800-RX-REFILL** (Mon\u2013Fri 8am\u20136pm)\n\n**At Pharmacy:**\nPresent your Rx number at any partnered pharmacy.\n\n\u26a0\ufe0f *Controlled substances require an in-person visit.*",
+    "quick_replies": [
+      "Find pharmacy",
+      "Track my prescription",
+      "Speak to pharmacist"
+    ]
+  },
+  {
+    "id": "r010",
+    "intent": "telehealth",
+    "active": true,
+    "keywords": [
+      "telehealth",
+      "telemedicine",
+      "online",
+      "virtual",
+      "video",
+      "remote",
+      "video call",
+      "online consultation"
+    ],
+    "patterns": [
+      "(virtual|online|video|remote).*(consult|appointment|visit|doctor)",
+      "telehealth|telemedicine"
+    ],
+    "response": "\ud83d\udcbb **Telehealth Virtual Consultations Available!**\n\nSee a doctor from the comfort of your home!\n\n**Best for:**\n\u2022 Cold, flu, and fever\n\u2022 Rashes and skin conditions\n\u2022 Mental health check-ins\n\u2022 Follow-up appointments\n\u2022 Prescription renewals\n\u2022 Lab result reviews\n\n**How it works:**\n1. Book online at **telehealth.medicare-clinic.com**\n2. Receive a secure video link by email\n3. Join the call at your scheduled time\n4. Receive e-prescription if needed\n\n**Cost:** $45 flat fee (most insurance covers it)\n**Wait time:** Usually under 15 minutes!",
+    "quick_replies": [
+      "Book telehealth now",
+      "Is my issue suitable?",
+      "Telehealth cost",
+      "Download app"
+    ]
+  },
+  {
+    "id": "r011",
+    "intent": "covid_testing",
+    "active": true,
+    "keywords": [
+      "covid",
+      "corona",
+      "coronavirus",
+      "pcr",
+      "rapid test",
+      "test positive",
+      "vaccine",
+      "booster"
+    ],
+    "patterns": [
+      "covid.*(test|positive|negative|vaccine)",
+      "(pcr|rapid|antigen).*(test)"
+    ],
+    "response": "\ud83e\udda0 **COVID-19 Services:**\n\n**Testing Available:**\n\u2022 PCR Test \u2014 Results in 24\u201348 hours ($75)\n\u2022 Rapid Antigen \u2014 Results in 15 min ($40)\n\u2022 At-Home Test Kits \u2014 Available at reception\n\n**Vaccination & Boosters:**\n\u2022 Walk-in vaccinations: Mon\u2013Sat 9am\u20134pm\n\u2022 All approved vaccines available\n\u2022 Free for all patients\n\n**If You Test Positive:**\n\u2022 Isolate immediately\n\u2022 Call our COVID hotline: **1-800-COV-HELP**\n\u2022 Telehealth consultation available\n\n**Booking:** covidtest.medicare-clinic.com",
+    "quick_replies": [
+      "Book COVID test",
+      "Vaccination appointment",
+      "COVID symptoms",
+      "Telehealth if positive"
+    ]
+  },
+  {
+    "id": "r012",
+    "intent": "mental_health",
+    "active": true,
+    "keywords": [
+      "mental health",
+      "anxiety",
+      "depression",
+      "stress",
+      "therapy",
+      "counseling",
+      "psychiatry",
+      "psychologist",
+      "mental",
+      "emotional"
+    ],
+    "patterns": [
+      "(mental|emotional).*(health|support|help)",
+      "(anxiety|depression|stress|therapy)"
+    ],
+    "response": "\ud83e\udde0 **Mental Health Services:**\n\nYour mental health matters. We offer:\n\n**Individual Therapy**\n\u2022 Cognitive Behavioral Therapy (CBT)\n\u2022 Trauma-focused therapy\n\u2022 Grief counseling\n\n**Psychiatric Services**\n\u2022 Medication management\n\u2022 ADHD assessment & treatment\n\n**Group Sessions**\n\u2022 Anxiety support group (Wednesdays 6pm)\n\u2022 Depression support group (Fridays 5pm)\n\n**Crisis Support:** Call **988** (Suicide & Crisis Lifeline)\n\n**First Appointment:** Usually within 5\u20137 business days\n\n\ud83d\udc99 *Seeking help is a sign of strength.*",
+    "quick_replies": [
+      "Book therapy session",
+      "Psychiatry appointment",
+      "Crisis resources",
+      "Online therapy"
+    ]
+  },
+  {
+    "id": "r013",
+    "intent": "symptoms_general",
+    "active": true,
+    "keywords": [
+      "pain",
+      "ache",
+      "hurts",
+      "suffering",
+      "symptom",
+      "feeling sick",
+      "not feeling well",
+      "unwell",
+      "dizzy",
+      "headache",
+      "nausea"
+    ],
+    "patterns": [
+      "(i feel|feeling|i have|i'm having).*(pain|sick|bad|unwell|dizzy)"
+    ],
+    "response": "\ud83e\ude7a I'm sorry you're not feeling well. While I can't diagnose conditions, here's guidance:\n\n**Seek immediate care if you have:**\n\u2022 Chest pain or shortness of breath \ud83d\udea8\n\u2022 Sudden severe headache\n\u2022 High fever (above 103\u00b0F/39.4\u00b0C)\n\u2022 Confusion or loss of consciousness\n\n**Schedule same-day appointment for:**\n\u2022 Moderate pain or fever\n\u2022 Worsening symptoms\n\u2022 New or unusual symptoms\n\n**Monitor at home:**\n\u2022 Mild cold or flu symptoms\n\u2022 Minor aches\n\n\u26a0\ufe0f *This is general guidance, not medical advice. Please consult a doctor for proper diagnosis.*",
+    "quick_replies": [
+      "Book urgent appointment",
+      "Emergency guidance",
+      "Telehealth consult",
+      "Find urgent care"
+    ]
+  },
+  {
+    "id": "r014",
+    "intent": "lab_results",
+    "active": true,
+    "keywords": [
+      "lab",
+      "results",
+      "test results",
+      "blood test",
+      "lab work",
+      "report",
+      "findings",
+      "pathology"
+    ],
+    "patterns": [
+      "(lab|test|blood).*(result|report|finding)",
+      "where.*(result|report)"
+    ],
+    "response": "\ud83d\udd2c **Lab Results Information:**\n\n**How to Access Results:**\n\n\ud83d\udcf1 **Patient Portal (Fastest):**\nLog in at myhealth.medicare-clinic.com\nResults appear in *My Health* \u2192 *Lab Results*\n\n\ud83d\udce7 **Email Notification:**\nYou'll get an email when results are ready\n\n\u23f1\ufe0f **Typical Turnaround:**\n\u2022 Blood panel \u2014 1\u20132 business days\n\u2022 Culture/Microbiology \u2014 3\u20135 days\n\u2022 Pathology/Biopsy \u2014 5\u201310 days\n\u2022 Imaging (X-ray, MRI) \u2014 24\u201348 hours\n\n\ud83d\udcde **Questions about results?**\nSpeak to your doctor via secure portal message or call reception.",
+    "quick_replies": [
+      "Access patient portal",
+      "Contact my doctor",
+      "Understand my results",
+      "Book follow-up"
+    ]
+  },
+  {
+    "id": "r015",
+    "intent": "billing",
+    "active": true,
+    "keywords": [
+      "bill",
+      "billing",
+      "payment",
+      "cost",
+      "price",
+      "fee",
+      "invoice",
+      "pay",
+      "charge",
+      "statement"
+    ],
+    "patterns": [
+      "(how much|cost|price|fee).*(appointment|visit|test)",
+      "(pay|payment|billing|bill)"
+    ],
+    "response": "\ud83d\udcb0 **Billing & Payment Information:**\n\n**Consultation Fees:**\n\u2022 General Consultation: $120\u2013$200\n\u2022 Specialist Visit: $200\u2013$450\n\u2022 Telehealth: $45 flat fee\n\u2022 Emergency: Variable (insurance dependent)\n\n**Payment Methods:**\n\u2705 All major credit/debit cards\n\u2705 Health Savings Account (HSA)\n\u2705 Payment plans available\n\u2705 Online bill pay via portal\n\n**For Billing Questions:**\n\ud83d\udcde Billing dept: **1-800-BILL-MED** (Mon\u2013Fri 8am\u20135pm)\n\ud83d\udce7 billing@medicare-clinic.com\n\n\ud83d\udc99 Financial hardship assistance available.",
+    "quick_replies": [
+      "Pay my bill",
+      "Insurance coverage",
+      "Financial assistance",
+      "Payment plan"
+    ]
+  },
+  {
+    "id": "r016",
+    "intent": "pediatrics",
+    "active": true,
+    "keywords": [
+      "child",
+      "children",
+      "kids",
+      "baby",
+      "infant",
+      "pediatric",
+      "toddler",
+      "pediatrician",
+      "newborn",
+      "vaccination child"
+    ],
+    "patterns": [
+      "(my child|my baby|my kid|for children|pediatric)",
+      "child.*(appointment|doctor|sick|vaccination)"
+    ],
+    "response": "\ud83d\udc76 **Pediatric Services at MediCare:**\n\n**Services for Ages 0\u201318:**\n\u2022 Newborn care & NICU support\n\u2022 Well-child visits & growth tracking\n\u2022 Childhood vaccinations\n\u2022 School & sports physicals\n\u2022 Pediatric urgent care\n\u2022 Child nutrition counseling\n\u2022 Developmental assessments (autism, ADHD)\n\n**Our Pediatric Team:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Lisa Park \u2014 General Pediatrics\n\ud83d\udc68\u200d\u2695\ufe0f Dr. Alex Torres \u2014 Pediatric Neurology\n\n**Vaccination Schedule:**\nWe follow the CDC recommended schedule.\n\nBring immunization records to all visits!",
+    "quick_replies": [
+      "Book pediatric visit",
+      "Vaccination schedule",
+      "Well-child check",
+      "Sick child appointment"
+    ]
+  },
+  {
+    "id": "r017",
+    "intent": "vaccination",
+    "active": true,
+    "keywords": [
+      "vaccine",
+      "vaccination",
+      "immunization",
+      "flu shot",
+      "booster",
+      "shot",
+      "jab",
+      "immunize"
+    ],
+    "patterns": [
+      "(vaccine|vaccination|flu shot|immunization|booster)"
+    ],
+    "response": "\ud83d\udc89 **Vaccination Services:**\n\n**Available Vaccines:**\n\u2022 Influenza (Flu) \u2014 Available Sept\u2013March\n\u2022 COVID-19 & Booster shots\n\u2022 Shingles (Shingrix)\n\u2022 Pneumonia (Pneumovax)\n\u2022 Travel vaccines (Typhoid, Hep A/B, Yellow Fever)\n\u2022 HPV Vaccine\n\u2022 Tetanus/Tdap booster\n\u2022 RSV Vaccine (adults 60+)\n\n**Walk-in Vaccinations:**\nMon\u2013Sat 9:00 AM \u2013 4:00 PM (No appointment needed!)\n\n**Cost:**\n\u2022 Most covered 100% by insurance\n\u2022 Uninsured: $25\u2013$85 depending on vaccine\n\nBring your vaccination record if available!",
+    "quick_replies": [
+      "Flu shot info",
+      "Travel vaccines",
+      "COVID vaccine",
+      "Check my records"
+    ]
+  },
+  {
+    "id": "r018",
+    "intent": "radiology",
+    "active": true,
+    "keywords": [
+      "xray",
+      "x-ray",
+      "mri",
+      "scan",
+      "ultrasound",
+      "ct scan",
+      "imaging",
+      "radiology",
+      "mammogram"
+    ],
+    "patterns": [
+      "(x.?ray|mri|ct scan|ultrasound|mammogram|imaging)"
+    ],
+    "response": "\ud83e\ude7b **Medical Imaging & Radiology:**\n\n**Services Available:**\n| Scan | Prep Needed | Duration |\n|------|-------------|----------|\n| X-Ray | None | 15 min |\n| MRI | Remove metal items | 30\u201360 min |\n| CT Scan | Fasting may be req. | 10\u201330 min |\n| Ultrasound | Varies | 20\u201345 min |\n| Mammogram | No deodorant | 30 min |\n\n**Booking:** Referral from your doctor required for MRI & CT.\n\n**Radiology Center:**\nGround floor, Building B\nOpen: Mon\u2013Fri 7am\u20137pm, Sat 8am\u20133pm\n\n\ud83d\udcde **Direct line:** 1-800-RAD-BOOK",
+    "quick_replies": [
+      "Book X-ray",
+      "Book MRI",
+      "Need a referral",
+      "Imaging results"
+    ]
+  },
+  {
+    "id": "r019",
+    "intent": "surgery",
+    "active": true,
+    "keywords": [
+      "surgery",
+      "surgical",
+      "operation",
+      "procedure",
+      "operation",
+      "hospital stay",
+      "pre-op",
+      "post-op",
+      "anesthesia"
+    ],
+    "patterns": [
+      "(surgery|surgical|operation|procedure|pre-op|post-op)"
+    ],
+    "response": "\ud83c\udfe5 **Surgical Services:**\n\n**Our Surgical Specialties:**\n\u2022 General Surgery (gallbladder, appendix, hernia)\n\u2022 Orthopedic Surgery (joint replacement, fractures)\n\u2022 Cardiac Surgery (bypass, valve repair)\n\u2022 Laparoscopic & Robotic Surgery\n\u2022 Day Surgery (go home same day)\n\n**Pre-Surgery Requirements:**\n1. Pre-operative consultation\n2. Lab work & ECG\n3. Anesthesia assessment\n4. Stop eating 8 hours before surgery\n5. Arrange transportation home\n\n**Recovery Support:**\n\u2022 Post-op care team\n\u2022 Physical therapy referrals\n\u2022 Home health aide options\n\n\ud83d\udcde Surgical scheduling: **1-800-SURG-OPT**",
+    "quick_replies": [
+      "Pre-op checklist",
+      "Recovery information",
+      "Contact surgeon's office",
+      "Insurance for surgery"
+    ]
+  },
+  {
+    "id": "r020",
+    "intent": "maternity",
+    "active": true,
+    "keywords": [
+      "pregnant",
+      "pregnancy",
+      "maternity",
+      "prenatal",
+      "antenatal",
+      "baby",
+      "obstetrician",
+      "ob-gyn",
+      "gynecology",
+      "delivery"
+    ],
+    "patterns": [
+      "(pregnant|pregnancy|prenatal|maternity|ob.?gyn|delivery|birth)"
+    ],
+    "response": "\ud83e\udd30 **Maternity & OB-GYN Services:**\n\n**Prenatal Care Program:**\n\u2022 First trimester: Monthly visits\n\u2022 Second trimester: Every 2\u20133 weeks\n\u2022 Third trimester: Weekly visits\n\n**Our Services:**\n\u2022 OB-GYN consultations\n\u2022 Ultrasounds & fetal monitoring\n\u2022 Childbirth classes\n\u2022 Labor & delivery support\n\u2022 Postpartum care\n\u2022 Lactation consulting\n\u2022 High-risk pregnancy care\n\n**Your OB-GYN Team:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Emma Rodriguez \u2014 OB/GYN\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Sarah Kim \u2014 Maternal-Fetal Medicine\n\n\ud83c\udf38 Congratulations on your pregnancy journey!",
+    "quick_replies": [
+      "Book prenatal visit",
+      "Childbirth classes",
+      "OB-GYN consultation",
+      "High-risk pregnancy"
+    ]
+  },
+  {
+    "id": "r021",
+    "intent": "physical_therapy",
+    "active": true,
+    "keywords": [
+      "physical therapy",
+      "physiotherapy",
+      "rehab",
+      "rehabilitation",
+      "sports injury",
+      "exercise therapy",
+      "physio"
+    ],
+    "patterns": [
+      "(physical therapy|physiotherapy|physio|rehab|rehabilitation)"
+    ],
+    "response": "\ud83c\udfc3 **Physical Therapy & Rehabilitation:**\n\n**We Treat:**\n\u2022 Sports injuries & sprains\n\u2022 Post-surgical rehabilitation\n\u2022 Back and neck pain\n\u2022 Arthritis management\n\u2022 Balance & fall prevention\n\u2022 Stroke rehabilitation\n\u2022 Pediatric therapy\n\n**Treatment Approaches:**\n\u2022 Manual therapy & massage\n\u2022 Exercise prescription\n\u2022 Ultrasound & electrical stimulation\n\u2022 Heat & cold therapy\n\u2022 Aquatic therapy (pool available)\n\n**Hours:** Mon\u2013Fri 7am\u20137pm, Sat 8am\u20132pm\n\n**Referral:** Doctor's referral preferred but not always required.\n\n\ud83d\udcde Book: **1-800-PHYSIO-1**",
+    "quick_replies": [
+      "Book PT session",
+      "Do I need a referral?",
+      "Sports injury",
+      "Back pain treatment"
+    ]
+  },
+  {
+    "id": "r022",
+    "intent": "dental",
+    "active": true,
+    "keywords": [
+      "dental",
+      "dentist",
+      "teeth",
+      "tooth",
+      "oral",
+      "cleaning",
+      "cavity",
+      "filling",
+      "braces",
+      "toothache"
+    ],
+    "patterns": [
+      "(dental|dentist|tooth|teeth|oral health|cavity|filling|braces)"
+    ],
+    "response": "\ud83e\uddb7 **Dental Services at MediCare:**\n\n**General Dentistry:**\n\u2022 Routine cleanings & exams\n\u2022 X-rays & diagnostics\n\u2022 Fillings & crowns\n\u2022 Tooth extractions\n\u2022 Root canals\n\n**Cosmetic Dentistry:**\n\u2022 Teeth whitening ($299)\n\u2022 Veneers & bonding\n\u2022 Smile makeovers\n\n**Orthodontics:**\n\u2022 Traditional braces\n\u2022 Clear aligners (Invisalign partner)\n\n**Emergency Dental:**\n\u2022 Same-day appointments for toothaches\n\n**Dental Team:**\n\ud83d\udc68\u200d\u2695\ufe0f Dr. Kevin Moore \u2014 General Dentist\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Jane Lee \u2014 Orthodontist\n\nMost dental insurance accepted!",
+    "quick_replies": [
+      "Book dental cleaning",
+      "Toothache emergency",
+      "Teeth whitening",
+      "Orthodontics consultation"
+    ]
+  },
+  {
+    "id": "r023",
+    "intent": "dermatology",
+    "active": true,
+    "keywords": [
+      "skin",
+      "dermatology",
+      "dermatologist",
+      "rash",
+      "acne",
+      "eczema",
+      "psoriasis",
+      "mole",
+      "skin cancer"
+    ],
+    "patterns": [
+      "(skin|dermatology|rash|acne|eczema|mole|dermatologist)"
+    ],
+    "response": "\u2728 **Dermatology Services:**\n\n**Medical Dermatology:**\n\u2022 Acne treatment (teen & adult)\n\u2022 Eczema & psoriasis management\n\u2022 Rash diagnosis & treatment\n\u2022 Skin cancer screening\n\u2022 Mole & lesion removal\n\u2022 Fungal infection treatment\n\n**Cosmetic Dermatology:**\n\u2022 Botox & fillers\n\u2022 Chemical peels\n\u2022 Laser skin resurfacing\n\u2022 Microneedling\n\n**Annual Skin Cancer Screening:**\nRecommended for everyone over 40 or those with high sun exposure.\n\n**Doctor:** Dr. Michelle Lee, Board-certified Dermatologist\n\n**Wait times:** 1\u20132 weeks for routine; same week for urgent concerns.",
+    "quick_replies": [
+      "Book skin check",
+      "Acne treatment",
+      "Mole removal",
+      "Cosmetic consult"
+    ]
+  },
+  {
+    "id": "r024",
+    "intent": "cardiology",
+    "active": true,
+    "keywords": [
+      "heart",
+      "cardiology",
+      "cardiologist",
+      "cardiac",
+      "ecg",
+      "ekg",
+      "electrocardiogram",
+      "cholesterol",
+      "blood pressure",
+      "hypertension",
+      "arrhythmia"
+    ],
+    "patterns": [
+      "(heart|cardiac|cardiology|ecg|ekg|blood pressure|cholesterol)"
+    ],
+    "response": "\ud83d\udc93 **Cardiology Services:**\n\n**Conditions We Treat:**\n\u2022 High blood pressure (hypertension)\n\u2022 Coronary artery disease\n\u2022 Heart failure\n\u2022 Arrhythmias (irregular heartbeat)\n\u2022 High cholesterol\n\u2022 Chest pain evaluation\n\n**Diagnostic Tests:**\n\u2022 ECG / EKG (same day)\n\u2022 Echocardiogram (ultrasound of heart)\n\u2022 Stress test / Treadmill test\n\u2022 Holter monitor (24-hour ECG)\n\u2022 Cardiac catheterization\n\n**Our Cardiologist:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Sarah Chen \u2014 Board-certified Cardiologist\nAvailable: Mon, Wed, Fri\n\n\u2764\ufe0f **Heart Health Tip:** Regular check-ups save lives!",
+    "quick_replies": [
+      "Book cardiology visit",
+      "ECG appointment",
+      "Heart symptoms",
+      "Blood pressure check"
+    ]
+  },
+  {
+    "id": "r025",
+    "intent": "neurology",
+    "active": true,
+    "keywords": [
+      "neurology",
+      "neurologist",
+      "brain",
+      "nerve",
+      "migraine",
+      "seizure",
+      "stroke",
+      "parkinson",
+      "alzheimer",
+      "ms",
+      "multiple sclerosis"
+    ],
+    "patterns": [
+      "(neurology|brain|nerve|migraine|seizure|stroke|parkinson|neurologist)"
+    ],
+    "response": "\ud83e\udde0 **Neurology Services:**\n\n**Conditions Treated:**\n\u2022 Migraines & chronic headaches\n\u2022 Epilepsy & seizures\n\u2022 Stroke prevention & recovery\n\u2022 Parkinson's disease\n\u2022 Alzheimer's & dementia\n\u2022 Multiple sclerosis (MS)\n\u2022 Peripheral neuropathy\n\u2022 Sleep disorders\n\n**Diagnostic Services:**\n\u2022 EEG (brain wave test)\n\u2022 MRI/CT neuroimaging\n\u2022 Nerve conduction studies\n\u2022 Lumbar puncture (if needed)\n\n**Neurologist:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Maria Santos, MD, PhD\nAvailable: Mon, Tue, Wed\n\nReferral from GP recommended for first visit.",
+    "quick_replies": [
+      "Neurology appointment",
+      "Migraine treatment",
+      "Stroke risk assessment",
+      "Memory concerns"
+    ]
+  },
+  {
+    "id": "r026",
+    "intent": "patient_portal",
+    "active": true,
+    "keywords": [
+      "patient portal",
+      "online account",
+      "login",
+      "register",
+      "account",
+      "portal",
+      "sign up",
+      "sign in",
+      "my health"
+    ],
+    "patterns": [
+      "(patient portal|online account|login|sign.?in|sign.?up)"
+    ],
+    "response": "\ud83d\udda5\ufe0f **Patient Portal \u2014 myhealth.medicare-clinic.com**\n\n**What you can do:**\n\u2705 View appointments & schedule new ones\n\u2705 Access lab results & test reports\n\u2705 Request prescription refills\n\u2705 Secure message your doctor\n\u2705 Pay bills online\n\u2705 Update personal information\n\u2705 View vaccination history\n\n**Getting Started:**\n1. Visit **myhealth.medicare-clinic.com**\n2. Click *Register* with your date of birth & patient ID\n3. Verify your email\n4. Set your password\n\n**Help:** portal-support@medicare-clinic.com\n\ud83d\udcde Tech support: **1-800-PORTAL-1**",
+    "quick_replies": [
+      "Register now",
+      "I forgot my password",
+      "App download",
+      "Portal features"
+    ]
+  },
+  {
+    "id": "r027",
+    "intent": "referral",
+    "active": true,
+    "keywords": [
+      "referral",
+      "refer",
+      "specialist referral",
+      "see specialist",
+      "get referred"
+    ],
+    "patterns": [
+      "(referral|refer me|see a specialist|get a referral)"
+    ],
+    "response": "\ud83d\udccb **Medical Referrals:**\n\n**How to Get a Referral:**\n1. See your Primary Care Physician (PCP) first\n2. Discuss your condition and need for specialist care\n3. Doctor submits referral electronically\n4. You receive referral confirmation via email\n5. Call the specialist to book your appointment\n\n**Typical Wait Times:**\n\u2022 Urgent referral: 1\u20133 business days\n\u2022 Routine referral: 5\u201310 business days\n\n**Self-Referral Specialists:**\n(No referral needed)\n\u2022 Dermatology\n\u2022 Optometry\n\u2022 OB/GYN\n\u2022 Mental Health\n\n**Questions?** Contact referral coordinator at **1-800-REFER-1**",
+    "quick_replies": [
+      "Book PCP visit",
+      "Check referral status",
+      "Self-referral specialists",
+      "Urgent referral"
+    ]
+  },
+  {
+    "id": "r028",
+    "intent": "blood_pressure",
+    "active": true,
+    "keywords": [
+      "blood pressure",
+      "hypertension",
+      "high bp",
+      "low bp",
+      "hypotension",
+      "bp check",
+      "pressure"
+    ],
+    "patterns": [
+      "blood pressure|hypertension|high bp|hypotension"
+    ],
+    "response": "\ud83e\ude7a **Blood Pressure Information:**\n\n**Normal Ranges:**\n| Status | Reading |\n|--------|---------|\n| Normal | Below 120/80 |\n| Elevated | 120\u2013129/under 80 |\n| High (Stage 1) | 130\u2013139/80\u201389 |\n| High (Stage 2) | 140+/90+ |\n| Crisis | Above 180/120 \ud83d\udea8 |\n\n**Free BP Checks Available:**\nMon\u2013Fri 8am\u20134pm (walk-in, no appointment)\nLocation: Nursing Station, Ground Floor\n\n**Managing High BP:**\n\u2022 Reduce sodium intake\n\u2022 Regular exercise\n\u2022 Limit alcohol\n\u2022 Medication if prescribed\n\n\ud83d\udcde For health concerns: Call your doctor or book a visit.",
+    "quick_replies": [
+      "Book BP check",
+      "Hypertension doctor",
+      "Medication questions",
+      "Heart health tips"
+    ]
+  },
+  {
+    "id": "r029",
+    "intent": "diabetes",
+    "active": true,
+    "keywords": [
+      "diabetes",
+      "diabetic",
+      "blood sugar",
+      "glucose",
+      "insulin",
+      "a1c",
+      "type 1",
+      "type 2",
+      "prediabetes"
+    ],
+    "patterns": [
+      "(diabetes|diabetic|blood sugar|glucose|insulin|a1c|prediabetes)"
+    ],
+    "response": "\ud83c\udf4e **Diabetes Care Services:**\n\n**Our Diabetes Program Includes:**\n\u2022 HbA1c blood testing\n\u2022 Blood glucose monitoring\n\u2022 Insulin management\n\u2022 Nutritional counseling\n\u2022 Foot care examinations\n\u2022 Eye screening (diabetic retinopathy)\n\u2022 Kidney function monitoring\n\n**Diabetes Educators:**\nOur certified educators offer:\n\u2022 1-on-1 coaching sessions\n\u2022 Group diabetes workshops\n\u2022 Meal planning support\n\u2022 Exercise guidance\n\n**Testing Schedule Reminder:**\n\u2022 HbA1c: Every 3\u20136 months\n\u2022 Eye exam: Annually\n\u2022 Foot exam: Each visit\n\n\ud83d\udcde Diabetes clinic: **1-800-DIAB-CARE**",
+    "quick_replies": [
+      "Book diabetes check",
+      "Nutritionist appointment",
+      "Medication questions",
+      "Blood sugar monitoring"
+    ]
+  },
+  {
+    "id": "r030",
+    "intent": "orthopedics",
+    "active": true,
+    "keywords": [
+      "orthopedic",
+      "orthopaedic",
+      "bone",
+      "joint",
+      "knee",
+      "hip",
+      "shoulder",
+      "fracture",
+      "broken",
+      "arthritis",
+      "spine",
+      "back pain"
+    ],
+    "patterns": [
+      "(orthopedic|bone|joint|knee|hip|fracture|broken bone|arthritis|spine)"
+    ],
+    "response": "\ud83e\uddb4 **Orthopedic Services:**\n\n**Conditions Treated:**\n\u2022 Fractures & broken bones\n\u2022 Joint pain (knee, hip, shoulder, wrist)\n\u2022 Arthritis & osteoporosis\n\u2022 Sports injuries (ACL, meniscus)\n\u2022 Spine conditions & back pain\n\u2022 Carpal tunnel syndrome\n\u2022 Tendon & ligament injuries\n\n**Procedures Available:**\n\u2022 Joint replacement (knee & hip)\n\u2022 Arthroscopic surgery\n\u2022 Bone density scanning (DEXA)\n\u2022 Casting & splinting\n\u2022 Cortisone injections\n\n**Our Orthopedic Specialist:**\n\ud83d\udc68\u200d\u2695\ufe0f Dr. James Patel, MD\nAvailable: Tue & Thu\n\n\ud83c\udfc3 **Sports Medicine** also available!",
+    "quick_replies": [
+      "Book orthopedic visit",
+      "Joint pain assessment",
+      "Sports injury",
+      "Post-surgery rehab"
+    ]
+  },
+  {
+    "id": "r031",
+    "intent": "wait_times",
+    "active": true,
+    "keywords": [
+      "wait",
+      "waiting",
+      "how long",
+      "queue",
+      "busy",
+      "crowded",
+      "wait time",
+      "appointment waiting"
+    ],
+    "patterns": [
+      "how long.*(wait|appointment|see a doctor)",
+      "wait.*(time|long|queue)"
+    ],
+    "response": "\u23f1\ufe0f **Current Wait Times:**\n\n**Emergency Department:** ~45 minutes (triage-based)\n**Urgent Care:** ~20\u201330 minutes\n**General Clinic:** ~10\u201315 minutes (by appointment)\n**Telehealth:** Under 15 minutes\n\n**Tips to Reduce Your Wait:**\n\u2022 Book appointments online in advance\n\u2022 Arrive 10 minutes early with documents ready\n\u2022 Use telehealth for minor issues\n\u2022 Complete pre-visit forms online\n\u2022 Off-peak hours: Before 10am or after 3pm\n\n**Real-Time Updates:**\nDownload the MediCare app for live wait time updates!\n\n\ud83d\udcf1 Available on iOS and Android.",
+    "quick_replies": [
+      "Book appointment to skip wait",
+      "Telehealth now",
+      "Urgent care walk-in",
+      "Download app"
+    ]
+  },
+  {
+    "id": "r032",
+    "intent": "parking",
+    "active": true,
+    "keywords": [
+      "parking",
+      "park",
+      "car",
+      "disabled parking",
+      "handicap",
+      "free parking",
+      "where to park"
+    ],
+    "patterns": [
+      "(parking|where to park|car park|disabled parking)"
+    ],
+    "response": "\ud83c\udd7f\ufe0f **Parking Information:**\n\n**Free Patient Parking:**\n\u2022 Lot A \u2014 Main building (200 spaces)\n\u2022 Lot B \u2014 North entrance (150 spaces)\n\u2022 Open 24/7 for patients\n\n**Accessible Parking:**\n\u2022 20 designated disability spaces near main entrance\n\u2022 Valid disability placard required\n\n**Valet Parking (Main Campus):**\n\u2022 Mon\u2013Fri 8am\u20136pm\n\u2022 $5 flat fee\n\u2022 Drop-off at main entrance\n\n**Important:**\n\u2022 Display your parking permit (given at reception)\n\u2022 Maximum 4-hour free parking for non-patients\n\n**Overflow:** Street parking available on Healthcare Blvd (metered).",
+    "quick_replies": [
+      "Get directions",
+      "Accessible services",
+      "Contact reception"
+    ]
+  },
+  {
+    "id": "r033",
+    "intent": "medical_records",
+    "active": true,
+    "keywords": [
+      "medical records",
+      "health records",
+      "records request",
+      "my records",
+      "transfer records",
+      "get my records",
+      "health information"
+    ],
+    "patterns": [
+      "(medical|health).*(records|history|information)",
+      "request.*(records|history)"
+    ],
+    "response": "\ud83d\udcc2 **Medical Records & Health Information:**\n\n**Requesting Your Records:**\n\n**Online (Fastest):**\nLog into your patient portal \u2192 My Health \u2192 Request Records\n\n**By Mail/Fax:**\nComplete the Records Release Form\nFax to: (555) 234-5678\nMail: MedRecords Dept, 123 Healthcare Blvd\n\n**In Person:**\nMedical Records Office, Room 102\nMon\u2013Fri 9am\u20135pm (bring photo ID)\n\n**Processing Time:**\n\u2022 Electronic records: 1\u20133 business days\n\u2022 Physical copies: 5\u20137 business days\n\n**Fees:**\n\u2022 Electronic: Free\n\u2022 Paper copies: $0.25/page\n\u2022 Rush requests: $25 extra",
+    "quick_replies": [
+      "Request records online",
+      "Transfer to another doctor",
+      "Download my records",
+      "Records privacy"
+    ]
+  },
+  {
+    "id": "r034",
+    "intent": "nutrition",
+    "active": true,
+    "keywords": [
+      "nutrition",
+      "diet",
+      "dietitian",
+      "nutritionist",
+      "weight loss",
+      "weight",
+      "meal plan",
+      "healthy eating",
+      "obesity",
+      "bmi"
+    ],
+    "patterns": [
+      "(nutrition|diet|dietitian|nutritionist|weight loss|meal plan|bmi|obesity)"
+    ],
+    "response": "\ud83e\udd57 **Nutrition & Dietary Services:**\n\n**Our Registered Dietitians Help With:**\n\u2022 Weight management programs\n\u2022 Diabetic meal planning\n\u2022 Heart-healthy diets\n\u2022 Food allergy & intolerance guidance\n\u2022 Sports nutrition\n\u2022 Eating disorder recovery support\n\u2022 Pediatric nutrition\n\u2022 Pre/post-surgery nutrition\n\n**How to Book:**\n\u2022 Referral from your doctor (preferred)\n\u2022 Self-refer for general wellness\n\n**Nutrition Workshops:**\n\ud83d\uddd3\ufe0f Healthy Cooking Demo \u2014 1st Saturday each month\n\ud83d\uddd3\ufe0f Diabetes Nutrition Class \u2014 Every Wednesday 4pm\n\n\ud83d\udcde Nutrition clinic: **1-800-NUTR-HELP**",
+    "quick_replies": [
+      "Book nutrition consult",
+      "Weight management",
+      "Diabetic diet plan",
+      "Sports nutrition"
+    ]
+  },
+  {
+    "id": "r035",
+    "intent": "ophthalmology",
+    "active": true,
+    "keywords": [
+      "eye",
+      "vision",
+      "ophthalmology",
+      "optometry",
+      "glasses",
+      "contact lens",
+      "eye exam",
+      "cataract",
+      "glaucoma",
+      "laser eye"
+    ],
+    "patterns": [
+      "(eye|vision|ophthalmology|optometry|cataract|glaucoma|laser eye)"
+    ],
+    "response": "\ud83d\udc41\ufe0f **Eye Care Services:**\n\n**General Optometry:**\n\u2022 Comprehensive eye exams\n\u2022 Glasses & contact lens prescriptions\n\u2022 Vision correction assessments\n\n**Medical Ophthalmology:**\n\u2022 Cataract diagnosis & surgery\n\u2022 Glaucoma screening & treatment\n\u2022 Macular degeneration care\n\u2022 Diabetic eye disease\n\u2022 Retinal conditions\n\n**Laser Eye Surgery:**\n\u2022 LASIK consultations\n\u2022 PRK evaluations\n\n**Annual Eye Exams Recommended For:**\n\u2022 Adults over 40\n\u2022 Diabetic patients\n\u2022 Anyone with glasses/contacts\n\n\ud83d\udc53 Prescription glasses available in our on-site optical shop!",
+    "quick_replies": [
+      "Book eye exam",
+      "Cataract consultation",
+      "Contact lens fitting",
+      "LASIK consultation"
+    ]
+  },
+  {
+    "id": "r036",
+    "intent": "ent",
+    "active": true,
+    "keywords": [
+      "ear",
+      "nose",
+      "throat",
+      "ent",
+      "hearing",
+      "tonsils",
+      "sinusitis",
+      "sinus",
+      "otolaryngology",
+      "hearing loss"
+    ],
+    "patterns": [
+      "(ear|nose|throat|ent|hearing|tonsils|sinusitis|sinus)"
+    ],
+    "response": "\ud83d\udc42 **ENT \u2014 Ear, Nose & Throat Services:**\n\n**Conditions Treated:**\n\u2022 Hearing loss & tinnitus\n\u2022 Ear infections & ear tubes\n\u2022 Sinusitis & nasal polyps\n\u2022 Tonsillitis & adenoid problems\n\u2022 Voice & swallowing disorders\n\u2022 Sleep apnea & snoring\n\u2022 Head & neck conditions\n\u2022 Vertigo & balance disorders\n\n**Procedures:**\n\u2022 Audiometry (hearing test)\n\u2022 Endoscopy\n\u2022 Tonsillectomy\n\u2022 Sinus surgery (FESS)\n\u2022 Hearing aid fitting\n\n**Available:** Tue, Thu & Fri by appointment\n\nReferral from GP is preferred but not mandatory.",
+    "quick_replies": [
+      "Book ENT appointment",
+      "Hearing test",
+      "Sinus treatment",
+      "Sleep apnea assessment"
+    ]
+  },
+  {
+    "id": "r037",
+    "intent": "urology",
+    "active": true,
+    "keywords": [
+      "urology",
+      "urologist",
+      "bladder",
+      "kidney",
+      "prostate",
+      "urinary",
+      "uti",
+      "incontinence",
+      "kidney stone"
+    ],
+    "patterns": [
+      "(urology|bladder|kidney|prostate|urinary|uti|incontinence|kidney stone)"
+    ],
+    "response": "\ud83e\ude7a **Urology Services:**\n\n**Conditions We Treat:**\n\u2022 Kidney stones\n\u2022 Urinary tract infections (UTI)\n\u2022 Benign prostatic hyperplasia (BPH)\n\u2022 Prostate cancer screening\n\u2022 Bladder incontinence\n\u2022 Kidney disease\n\u2022 Erectile dysfunction\n\u2022 Infertility (male)\n\n**Prostate Cancer Screening:**\nPSA test recommended for men over 50 (or 45 with family history).\n\n**UTI Fast Track:**\nSame-day telehealth appointment available for uncomplicated UTIs!\n\n\ud83d\udcde Urology department: **1-800-URO-CARE**\n\nReferral recommended for complex conditions.",
+    "quick_replies": [
+      "Urology appointment",
+      "UTI telehealth",
+      "Prostate screening",
+      "Kidney stone treatment"
+    ]
+  },
+  {
+    "id": "r038",
+    "intent": "endocrinology",
+    "active": true,
+    "keywords": [
+      "thyroid",
+      "hormone",
+      "endocrine",
+      "endocrinology",
+      "diabetes type 1",
+      "adrenal",
+      "pituitary",
+      "testosterone",
+      "estrogen",
+      "menopause"
+    ],
+    "patterns": [
+      "(thyroid|hormone|endocrine|endocrinology|menopause|testosterone)"
+    ],
+    "response": "\u2697\ufe0f **Endocrinology & Hormone Health:**\n\n**Conditions Treated:**\n\u2022 Thyroid disorders (hypo/hyperthyroidism)\n\u2022 Type 1 & Type 2 Diabetes\n\u2022 Adrenal disorders (Cushing's, Addison's)\n\u2022 Polycystic Ovary Syndrome (PCOS)\n\u2022 Menopause & hormone therapy\n\u2022 Testosterone therapy\n\u2022 Osteoporosis\n\u2022 Growth disorders\n\n**Diagnostic Tests:**\n\u2022 Thyroid panel (TSH, T3, T4)\n\u2022 Hormone level blood tests\n\u2022 Bone density (DEXA scan)\n\u2022 Glucose tolerance test\n\n**Endocrinologist:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Rachel Nguyen \u2014 Available Wed & Fri\n\nReferral from PCP required.",
+    "quick_replies": [
+      "Thyroid test",
+      "PCOS consultation",
+      "Hormone therapy",
+      "Book endocrinology"
+    ]
+  },
+  {
+    "id": "r039",
+    "intent": "rheumatology",
+    "active": true,
+    "keywords": [
+      "rheumatology",
+      "rheumatoid",
+      "lupus",
+      "fibromyalgia",
+      "gout",
+      "autoimmune",
+      "inflammation",
+      "joint swelling"
+    ],
+    "patterns": [
+      "(rheumatology|rheumatoid|lupus|fibromyalgia|gout|autoimmune)"
+    ],
+    "response": "\ud83d\udd2c **Rheumatology Services:**\n\n**Autoimmune & Inflammatory Conditions:**\n\u2022 Rheumatoid Arthritis (RA)\n\u2022 Lupus (SLE)\n\u2022 Psoriatic Arthritis\n\u2022 Gout & pseudogout\n\u2022 Fibromyalgia\n\u2022 Sj\u00f6gren's syndrome\n\u2022 Vasculitis\n\u2022 Ankylosing spondylitis\n\n**Treatment Options:**\n\u2022 Disease-modifying drugs (DMARDs)\n\u2022 Biologics & targeted therapies\n\u2022 Corticosteroid injections\n\u2022 Infusion therapy on-site\n\u2022 Physical & occupational therapy\n\n**Diagnosis Tools:**\n\u2022 Autoimmune antibody panels\n\u2022 Joint fluid analysis\n\u2022 Imaging (MRI, ultrasound)\n\n\ud83d\udcde Rheumatology: **1-800-RHEUM-1**",
+    "quick_replies": [
+      "Rheumatology appointment",
+      "RA treatment",
+      "Autoimmune testing",
+      "Infusion therapy"
+    ]
+  },
+  {
+    "id": "r040",
+    "intent": "allergy",
+    "active": true,
+    "keywords": [
+      "allergy",
+      "allergic",
+      "allergist",
+      "anaphylaxis",
+      "epipen",
+      "asthma",
+      "pollen",
+      "food allergy",
+      "hay fever",
+      "hives"
+    ],
+    "patterns": [
+      "(allergy|allergic|anaphylaxis|asthma|pollen|hay fever|hives)"
+    ],
+    "response": "\ud83c\udf3f **Allergy & Immunology Services:**\n\n**We Test & Treat:**\n\u2022 Seasonal allergies (pollen, mold, dust)\n\u2022 Food allergies (peanut, shellfish, dairy)\n\u2022 Drug allergies\n\u2022 Insect sting allergies\n\u2022 Pet allergies\n\u2022 Asthma & chronic cough\n\u2022 Hives & eczema\n\u2022 Anaphylaxis management\n\n**Allergy Testing:**\n\u2022 Skin prick test (30 min)\n\u2022 Blood IgE testing\n\u2022 Patch testing for contact allergies\n\n**Immunotherapy (Allergy Shots):**\nLong-term desensitization available!\n\n\ud83d\udea8 **Emergency:** If having anaphylaxis, call 911 immediately!\n\n\ud83d\udcde Allergy clinic: **1-800-ALLERGY**",
+    "quick_replies": [
+      "Allergy testing",
+      "Asthma consultation",
+      "Food allergy",
+      "Immunotherapy info"
+    ]
+  },
+  {
+    "id": "r041",
+    "intent": "occupational_health",
+    "active": true,
+    "keywords": [
+      "work",
+      "workplace",
+      "occupational",
+      "work injury",
+      "employment",
+      "drug test",
+      "pre employment",
+      "workers comp",
+      "work physical"
+    ],
+    "patterns": [
+      "(work.*(injury|physical|related)|occupational|workers comp|pre.?employment)"
+    ],
+    "response": "\ud83d\udcbc **Occupational Health Services:**\n\n**Employer & Employee Services:**\n\u2022 Pre-employment physicals\n\u2022 Drug & alcohol testing (DOT & non-DOT)\n\u2022 Workplace injury treatment\n\u2022 Workers' compensation cases\n\u2022 Fit-for-duty evaluations\n\u2022 OSHA compliance support\n\u2022 Respiratory fit testing\n\u2022 Vision & hearing screenings\n\n**Work Injury Protocol:**\n1. Report injury to your employer\n2. Visit our occupational health clinic\n3. We coordinate with your employer & insurer\n\n**Corporate Health Programs:**\nWe partner with over 200 local businesses!\n\n\ud83d\udcde Occupational Health: **1-800-OCC-HLTH**\nOpen: Mon\u2013Fri 7am\u20136pm",
+    "quick_replies": [
+      "Work injury treatment",
+      "Pre-employment physical",
+      "Drug testing",
+      "Corporate partnership"
+    ]
+  },
+  {
+    "id": "r042",
+    "intent": "sleep",
+    "active": true,
+    "keywords": [
+      "sleep",
+      "insomnia",
+      "sleep apnea",
+      "snoring",
+      "tired",
+      "fatigue",
+      "cpap",
+      "sleep study",
+      "drowsy"
+    ],
+    "patterns": [
+      "(sleep apnea|insomnia|snoring|cpap|sleep study|sleep disorder)"
+    ],
+    "response": "\ud83d\ude34 **Sleep Medicine Services:**\n\n**Sleep Disorders We Treat:**\n\u2022 Obstructive Sleep Apnea (OSA)\n\u2022 Insomnia (chronic & acute)\n\u2022 Narcolepsy\n\u2022 Restless leg syndrome\n\u2022 Sleepwalking / parasomnias\n\u2022 Shift work sleep disorder\n\u2022 Hypersomnia\n\n**Sleep Study (Polysomnography):**\nOvernight study in our comfortable sleep lab or at-home test kit available!\n\n**CPAP Services:**\n\u2022 CPAP fitting & training\n\u2022 Equipment sales & support\n\u2022 Mask replacement program\n\n**Sleep Hygiene Tips:**\n\u2022 Keep consistent sleep schedule\n\u2022 Avoid screens 1 hour before bed\n\u2022 Cool, dark room environment\n\n\ud83d\udcde Sleep clinic: **1-800-SLEEP-ZZ**",
+    "quick_replies": [
+      "Book sleep study",
+      "CPAP consultation",
+      "Insomnia treatment",
+      "Sleep apnea symptoms"
+    ]
+  },
+  {
+    "id": "r043",
+    "intent": "gastroenterology",
+    "active": true,
+    "keywords": [
+      "gastro",
+      "stomach",
+      "digestive",
+      "colonoscopy",
+      "endoscopy",
+      "ibs",
+      "crohn",
+      "colitis",
+      "bowel",
+      "acid reflux",
+      "gerd",
+      "liver"
+    ],
+    "patterns": [
+      "(gastro|stomach|colonoscopy|endoscopy|ibs|crohn|colitis|acid reflux|gerd|liver)"
+    ],
+    "response": "\ud83e\udec1 **Gastroenterology (GI) Services:**\n\n**Conditions Treated:**\n\u2022 Acid reflux / GERD\n\u2022 Irritable Bowel Syndrome (IBS)\n\u2022 Crohn's disease & ulcerative colitis\n\u2022 Celiac disease\n\u2022 Liver disease (hepatitis, cirrhosis)\n\u2022 Colorectal cancer screening\n\u2022 Peptic ulcers\n\n**Procedures:**\n\u2022 Colonoscopy (colon cancer screening)\n\u2022 Upper endoscopy (EGD)\n\u2022 ERCP (bile duct procedure)\n\u2022 Capsule endoscopy\n\u2022 Liver biopsy\n\n**Colon Cancer Screening:**\nRecommended starting at age 45!\nSchedule your colonoscopy today.\n\n\ud83d\udcde GI department: **1-800-GI-CARE**",
+    "quick_replies": [
+      "Colonoscopy booking",
+      "GI appointment",
+      "Acid reflux help",
+      "Liver screening"
+    ]
+  },
+  {
+    "id": "r044",
+    "intent": "oncology",
+    "active": true,
+    "keywords": [
+      "cancer",
+      "oncology",
+      "oncologist",
+      "tumor",
+      "chemotherapy",
+      "radiation",
+      "chemo",
+      "biopsy",
+      "malignant",
+      "benign"
+    ],
+    "patterns": [
+      "(cancer|oncology|tumor|chemotherapy|radiation|chemo|oncologist)"
+    ],
+    "response": "\ud83c\udf97\ufe0f **Oncology & Cancer Care:**\n\n**Our Cancer Care Services:**\n\u2022 Medical oncology (chemotherapy)\n\u2022 Radiation oncology\n\u2022 Surgical oncology\n\u2022 Cancer screening & early detection\n\u2022 Palliative care & pain management\n\u2022 Survivorship programs\n\u2022 Genetic counseling\n\n**Cancer Screenings Available:**\n\u2022 Breast (mammogram)\n\u2022 Cervical (Pap smear)\n\u2022 Colon (colonoscopy)\n\u2022 Lung (low-dose CT)\n\u2022 Skin (dermatology exam)\n\u2022 Prostate (PSA test)\n\n**Support Services:**\n\u2022 Cancer support groups\n\u2022 Oncology social workers\n\u2022 Nutritional support\n\n\ud83d\udc99 *You are not alone. Our compassionate team is here.*\n\n\ud83d\udcde Cancer care: **1-800-CANCER-CARE**",
+    "quick_replies": [
+      "Cancer screening",
+      "Oncology consultation",
+      "Support resources",
+      "Second opinion"
+    ]
+  },
+  {
+    "id": "r045",
+    "intent": "accessibility",
+    "active": true,
+    "keywords": [
+      "wheelchair",
+      "disabled",
+      "disability",
+      "accessibility",
+      "handicap",
+      "hearing impaired",
+      "visually impaired",
+      "sign language",
+      "interpreter"
+    ],
+    "patterns": [
+      "(wheelchair|disabled|disability|accessibility|hearing impaired|sign language|interpreter)"
+    ],
+    "response": "\u267f **Accessibility & Accommodation Services:**\n\n**Physical Accessibility:**\n\u2022 Wheelchair ramps at all entrances\n\u2022 Elevators throughout the building\n\u2022 Accessible restrooms on every floor\n\u2022 Wheelchair & mobility aid loan program\n\u2022 Accessible parking (20 spaces near entrance)\n\n**Communication Accessibility:**\n\u2022 Sign language interpreters (24-hour notice)\n\u2022 Language interpreters (40+ languages)\n\u2022 Large print materials available\n\u2022 Audio assistance devices\n\u2022 Braille signage throughout\n\n**Requesting Accommodations:**\nPlease inform us when booking:\n\ud83d\udcde **1-800-ACCESS-1**\n\ud83d\udce7 accessibility@medicare-clinic.com\n\n*We are committed to serving ALL patients with dignity.*",
+    "quick_replies": [
+      "Request interpreter",
+      "Wheelchair assistance",
+      "Special accommodations",
+      "Language services"
+    ]
+  },
+  {
+    "id": "r046",
+    "intent": "pharmacy",
+    "active": true,
+    "keywords": [
+      "pharmacy",
+      "pharmacist",
+      "drug store",
+      "pick up medication",
+      "medication available",
+      "drug interaction",
+      "side effects"
+    ],
+    "patterns": [
+      "(pharmacy|pharmacist|pick up.*(medication|prescription)|drug interaction)"
+    ],
+    "response": "\ud83d\udc8a **In-Clinic Pharmacy Services:**\n\n**Location:** Ground Floor, Building A (near main entrance)\n\n**Hours:**\n\u2022 Mon\u2013Fri: 8:00 AM \u2013 8:00 PM\n\u2022 Saturday: 9:00 AM \u2013 5:00 PM\n\u2022 Sunday: 10:00 AM \u2013 3:00 PM\n\n**Services:**\n\u2022 Prescription filling (most ready in 20 min)\n\u2022 OTC medication consultations\n\u2022 Medication synchronization\n\u2022 Blister packaging for complex regimens\n\u2022 Medication review consultations\n\u2022 Drug interaction checks\n\u2022 Immunizations\n\n**Delivery:**\nFree home delivery for prescriptions within 10 miles!\n\n\ud83d\udcde Pharmacy direct: **(555) 789-0123**",
+    "quick_replies": [
+      "Refill prescription",
+      "Delivery options",
+      "Drug interaction check",
+      "OTC advice"
+    ]
+  },
+  {
+    "id": "r047",
+    "intent": "social_work",
+    "active": true,
+    "keywords": [
+      "social worker",
+      "financial help",
+      "assistance",
+      "hardship",
+      "affordable",
+      "low income",
+      "free care",
+      "charity",
+      "support services"
+    ],
+    "patterns": [
+      "(social worker|financial.*(help|assistance|hardship)|low income|free care|charity)"
+    ],
+    "response": "\ud83d\udc99 **Patient Support & Social Services:**\n\nWe believe healthcare should be accessible to everyone!\n\n**Financial Assistance:**\n\u2022 Sliding scale fees based on income\n\u2022 Free care for qualifying patients\n\u2022 Payment plans (0% interest)\n\u2022 Pharmaceutical assistance programs\n\u2022 Medicaid enrollment assistance\n\n**Social Work Services:**\n\u2022 Housing & transportation coordination\n\u2022 Food security referrals\n\u2022 Mental health crisis support\n\u2022 Domestic violence resources\n\u2022 Disability benefit applications\n\u2022 Caregiver support\n\n**How to Apply:**\nSpeak to any staff member, or visit Room 101 (Social Work Office)\nMon\u2013Fri 9am\u20135pm\n\n\ud83d\udcde **1-800-SOC-WORK**",
+    "quick_replies": [
+      "Financial assistance",
+      "Social worker appointment",
+      "Community resources",
+      "Insurance help"
+    ]
+  },
+  {
+    "id": "r048",
+    "intent": "home_health",
+    "active": true,
+    "keywords": [
+      "home health",
+      "home care",
+      "nurse at home",
+      "in-home care",
+      "home visit",
+      "elderly care",
+      "caregiver"
+    ],
+    "patterns": [
+      "(home health|home care|nurse at home|in.home care|home visit)"
+    ],
+    "response": "\ud83c\udfe0 **Home Health Care Services:**\n\n**Available In-Home Services:**\n\u2022 Skilled nursing visits\n\u2022 Wound care & dressing changes\n\u2022 IV therapy administration\n\u2022 Physical & occupational therapy\n\u2022 Speech therapy\n\u2022 Medication management\n\u2022 Vital signs monitoring\n\u2022 Post-surgical care\n\n**Who Qualifies:**\n\u2022 Homebound patients\n\u2022 Post-hospital discharge\n\u2022 Chronic disease management\n\u2022 Elderly & frail adults\n\n**Cost:**\nMost home health covered by Medicare, Medicaid, and major insurance plans.\n\n**Referral:** Your doctor must authorize home health services.\n\n\ud83d\udcde Home Health: **1-800-HOME-HLTH**",
+    "quick_replies": [
+      "Home health referral",
+      "Post-surgery home care",
+      "Elderly care services",
+      "Insurance coverage"
+    ]
+  },
+  {
+    "id": "r049",
+    "intent": "second_opinion",
+    "active": true,
+    "keywords": [
+      "second opinion",
+      "another doctor",
+      "different opinion",
+      "not sure about diagnosis",
+      "unsure"
+    ],
+    "patterns": [
+      "second opinion|another doctor|different diagnosis"
+    ],
+    "response": "\ud83d\udd0d **Seeking a Second Opinion:**\n\nWe completely support patients seeking second opinions \u2014 it's your right!\n\n**How to Request:**\n1. Call our **Second Opinion Coordinator** at **1-800-2ND-OPNION**\n2. Provide your current diagnosis and medical records\n3. We'll match you with an appropriate specialist\n4. Appointment within 5\u20137 business days\n\n**We Accept Referrals From:**\n\u2022 Other hospitals and clinics\n\u2022 Out-of-state providers\n\u2022 International patients\n\n**What to Bring:**\n\u2022 All previous test results\n\u2022 Imaging (X-rays, MRI, CT scans)\n\u2022 List of current medications\n\u2022 Previous treatment history\n\n\ud83d\udc99 *An informed patient is an empowered patient.*",
+    "quick_replies": [
+      "Request second opinion",
+      "Transfer my records",
+      "Specialist consultation",
+      "Contact coordinator"
+    ]
+  },
+  {
+    "id": "r050",
+    "intent": "goodbye",
+    "active": true,
+    "keywords": [
+      "thank you",
+      "thanks",
+      "bye",
+      "goodbye",
+      "see you",
+      "that's all",
+      "done",
+      "exit",
+      "quit"
+    ],
+    "patterns": [
+      "^(bye|goodbye|thanks|thank you|that.?s all)"
+    ],
+    "response": "\ud83d\ude0a You're very welcome! Thank you for choosing **MediCare Assistant**.\n\n**Quick Reminders:**\n\u2022 \ud83d\udcf1 Download our app for instant access\n\u2022 \ud83d\udda5\ufe0f Manage everything at **myhealth.medicare-clinic.com**\n\u2022 \ud83d\udcde 24/7 nurse line: **1-800-NURS-HELP**\n\u2022 \ud83d\udea8 Emergencies: Always call **911** first\n\nWe're here whenever you need us. Take care and stay healthy! \ud83d\udc99",
+    "quick_replies": [
+      "Start over",
+      "Book appointment",
+      "Contact us"
+    ]
+  },
+  {
+    "id": "r051",
+    "intent": "about_bot",
+    "active": true,
+    "keywords": [
+      "who are you",
+      "what are you",
+      "are you a bot",
+      "are you human",
+      "are you ai",
+      "chatbot",
+      "robot"
+    ],
+    "patterns": [
+      "(who|what).*(are you|is this)",
+      "(bot|ai|robot|human|chatbot)"
+    ],
+    "response": "\ud83e\udd16 I'm **MediCare AI Assistant**, a smart healthcare chatbot designed to help you navigate our healthcare services quickly and easily!\n\n**I can help you with:**\n\u2022 Booking and managing appointments\n\u2022 Finding the right doctor or specialist\n\u2022 Answering questions about our services\n\u2022 Providing health information and guidance\n\u2022 Connecting you with emergency services when needed\n\n**I'm available 24/7** \u2014 even when the clinic is closed!\n\n\u26a0\ufe0f *I'm a rule-based assistant and cannot provide medical diagnoses. Always consult a licensed physician for medical advice.*\n\nIs there anything I can help you with today?",
+    "quick_replies": [
+      "Book appointment",
+      "Find a doctor",
+      "Clinic information",
+      "Emergency help"
+    ]
+  },
+  {
+    "id": "r052",
+    "intent": "contact",
+    "active": true,
+    "keywords": [
+      "contact",
+      "phone number",
+      "call",
+      "email",
+      "reach",
+      "get in touch",
+      "speak to someone",
+      "human",
+      "real person"
+    ],
+    "patterns": [
+      "(contact|call|email|speak to|talk to).*(clinic|doctor|someone|human|staff|reception)"
+    ],
+    "response": "\ud83d\udcde **Contact MediCare Clinic:**\n\n**Main Reception:** 1-800-MEDICARE\n**Emergency:** 911 (always) or 1-800-MED-EMER\n**Nurse Advice Line:** 1-800-NURS-HELP (24/7)\n**Billing:** 1-800-BILL-MED\n**Pharmacy:** (555) 789-0123\n**Portal Support:** 1-800-PORTAL-1\n\n**Email:**\n\ud83d\udce7 info@medicare-clinic.com\n\ud83d\udce7 billing@medicare-clinic.com\n\ud83d\udce7 portal-support@medicare-clinic.com\n\n**Live Chat:** Available on our website\n**Fax:** (555) 234-5678\n\n**In Person:**\n123 Healthcare Blvd \u2014 Mon\u2013Sat, 7am\u20138pm\n\nWould you like to speak to someone right now?",
+    "quick_replies": [
+      "Call reception",
+      "Send a message",
+      "Live chat",
+      "Visit us"
+    ]
+  },
+  {
+    "id": "r053",
+    "intent": "child_vaccines",
+    "active": true,
+    "keywords": [
+      "child vaccine",
+      "kids vaccine",
+      "baby vaccine",
+      "childhood immunization",
+      "mmr",
+      "dtap",
+      "childhood vaccine schedule"
+    ],
+    "patterns": [
+      "(child|baby|infant|kid).*(vaccine|vaccination|immunization|shot)"
+    ],
+    "response": "\ud83d\udc89 **Childhood Vaccination Schedule:**\n\n**Birth \u2013 6 weeks:** Hepatitis B\n**2 months:** DTaP, IPV, Hib, PCV15, Rotavirus\n**4 months:** DTaP, IPV, Hib, PCV15, Rotavirus\n**6 months:** DTaP, IPV, Hib, PCV15, Influenza (annual)\n**12\u201315 months:** MMR, Varicella, Hep A, PCV15\n**4\u20136 years:** DTaP booster, MMR booster, Varicella booster\n**11\u201312 years:** HPV, Tdap, Meningococcal\n\n**Walk-in Available:** Mon\u2013Sat 9am\u20134pm\n**Cost:** Covered by most insurance & state programs (VFC for qualifying families)\n\n\ud83d\udccb Bring your child's vaccination record to every visit!",
+    "quick_replies": [
+      "Schedule child vaccines",
+      "What vaccines are needed?",
+      "VFC program",
+      "Pediatric appointment"
+    ]
+  },
+  {
+    "id": "r054",
+    "intent": "palliative_care",
+    "active": true,
+    "keywords": [
+      "hospice",
+      "palliative",
+      "end of life",
+      "terminal",
+      "comfort care",
+      "dying",
+      "death",
+      "elderly",
+      "serious illness"
+    ],
+    "patterns": [
+      "(hospice|palliative care|end of life|terminal.*(illness|care))"
+    ],
+    "response": "\ud83d\udd4a\ufe0f **Palliative & Hospice Care:**\n\nOur compassionate team provides specialized care focused on comfort, dignity, and quality of life.\n\n**Palliative Care** (alongside curative treatment):\n\u2022 Pain and symptom management\n\u2022 Emotional and spiritual support\n\u2022 Care coordination\n\u2022 Family counseling\n\u2022 Can begin at any stage of illness\n\n**Hospice Care** (for end-of-life):\n\u2022 In-home hospice services\n\u2022 Inpatient hospice facility\n\u2022 Bereavement support for families\n\u2022 Chaplain & spiritual care\n\u2022 24/7 on-call nursing\n\n\ud83d\udc99 *Our team is honored to walk alongside patients and families during these sacred moments.*\n\n\ud83d\udcde Palliative Care: **1-800-PALLIAT**",
+    "quick_replies": [
+      "Palliative care referral",
+      "Hospice eligibility",
+      "Family counseling",
+      "Pain management"
+    ]
+  },
+  {
+    "id": "r055",
+    "intent": "womens_health",
+    "active": true,
+    "keywords": [
+      "women",
+      "woman",
+      "female",
+      "pap smear",
+      "mammogram",
+      "pcos",
+      "menstrual",
+      "period",
+      "pelvic",
+      "contraception",
+      "birth control"
+    ],
+    "patterns": [
+      "(pap smear|mammogram|pcos|menstrual|birth control|contraception|women.?s health|female health)"
+    ],
+    "response": "\ud83c\udf38 **Women's Health Services:**\n\n**Preventive Screenings:**\n\u2022 Pap smear & HPV test (every 3\u20135 years, 21+)\n\u2022 Mammogram (annually, 40+)\n\u2022 Pelvic exams\n\u2022 STI screening\n\u2022 Bone density (DEXA)\n\n**Reproductive Health:**\n\u2022 Contraception counseling (pill, IUD, implant, patch)\n\u2022 PCOS management\n\u2022 Fertility assessments\n\u2022 Menopause management\n\u2022 Hormone replacement therapy\n\n**Menstrual Health:**\n\u2022 Heavy period treatment\n\u2022 Endometriosis care\n\u2022 PMDD management\n\n**OB-GYN Team:**\n\ud83d\udc69\u200d\u2695\ufe0f Dr. Emma Rodriguez & Dr. Sarah Kim\n\nAnnual well-woman visit recommended for all women 21+!",
+    "quick_replies": [
+      "Book pap smear",
+      "Mammogram appointment",
+      "Birth control consult",
+      "OB-GYN visit"
+    ]
+  }
+]

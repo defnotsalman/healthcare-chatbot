@@ -1,0 +1,21 @@
+{
+  "total_messages": 9,
+  "intent_counts": {
+    "greeting": 1,
+    "emergency": 1,
+    "ent": 1,
+    "hours": 1,
+    "book_appointment": 1,
+    "dental": 2,
+    "fallback": 1,
+    "contact": 1
+  },
+  "hourly_activity": {
+    "21": 3,
+    "16": 6
+  },
+  "feedback_ratings": [],
+  "daily_counts": {
+    "2026-03-11": 9
+  }
+}
